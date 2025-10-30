@@ -6,7 +6,7 @@
 /*   By: fbendnan <fbendnan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/30 21:08:29 by fbendnan          #+#    #+#             */
-/*   Updated: 2025/10/30 23:14:37 by fbendnan         ###   ########.fr       */
+/*   Updated: 2025/10/31 00:18:28 by fbendnan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -28,10 +28,8 @@ static int	ft_existchar(char c, char const *set)
 	return (0);
 }
 
-
 char	*ft_strtrim(char const *s1, char const *set)
 {
-	size_t	len_s1;
 	size_t	start;
 	size_t	end;
 	size_t	i;
@@ -41,10 +39,9 @@ char	*ft_strtrim(char const *s1, char const *set)
 		return (NULL);
 	if (!set)
 		return (ft_strdup(s1));
-	len_s1 = ft_strlen(s1);
+	end = ft_strlen(s1);
 	start = 0;
-	end = len_s1;
-	while (ft_existchar(s1[start], set) && start <= len_s1)
+	while (ft_existchar(s1[start], set) && start <= end)
 		start++;
 	while (ft_existchar(s1[end - 1], set) && end > start)
 		end--;
@@ -57,6 +54,5 @@ char	*ft_strtrim(char const *s1, char const *set)
 		s1_cpy[i] = s1[start + i];
 		i++;
 	}
-	s1_cpy[i] = '\0';
-	return (s1_cpy);
+	return (s1_cpy[i] = '\0', s1_cpy);
 }
