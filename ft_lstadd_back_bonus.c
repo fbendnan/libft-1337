@@ -1,3 +1,15 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   ft_lstadd_back_bonus.c                             :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: fbendnan <fbendnan@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2025/11/01 16:14:39 by fbendnan          #+#    #+#             */
+/*   Updated: 2025/11/01 16:14:40 by fbendnan         ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "libft.h"
 
 void	ft_lstadd_back(t_list **lst, t_list *new)
@@ -14,16 +26,12 @@ void	ft_lstadd_back(t_list **lst, t_list *new)
 // #include <stdio.h>
 // int main()
 // {
-
 // 	t_list *node1 = ft_lstnew(ft_strdup("hello\n"));
 // 	t_list *node2 = ft_lstnew(ft_strdup("world\n"));
 // 	t_list *node3 = ft_lstnew(ft_strdup("heeeeey\n"));
 // 	t_list *node4 = ft_lstnew(ft_strdup("111112\n"));
-
-
 // 	printf("%s", (char *)node1->content);
 // 	printf("%s", (char *)node2->content);
-
 // 	node1->next= node2;
 // 	node2->next= node3;
 // 	node3->next= node4;
