@@ -6,7 +6,7 @@
 /*   By: fbendnan <fbendnan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/29 11:28:04 by fbendnan          #+#    #+#             */
-/*   Updated: 2025/10/30 20:49:27 by fbendnan         ###   ########.fr       */
+/*   Updated: 2025/11/02 18:52:10 by fbendnan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -14,5 +14,7 @@
 
 void	ft_putstr_fd(char *s, int fd)
 {
+	if (!s)
+		return (NULL);
 	write(fd, s, ft_strlen(s));
 }
