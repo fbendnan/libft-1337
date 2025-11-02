@@ -6,7 +6,7 @@
 /*   By: fbendnan <fbendnan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/11/01 16:14:51 by fbendnan          #+#    #+#             */
-/*   Updated: 2025/11/02 16:35:39 by fbendnan         ###   ########.fr       */
+/*   Updated: 2025/11/02 21:22:47 by fbendnan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -15,7 +15,7 @@
 t_list	*ft_lstlast(t_list *lst)
 {
 	if (!lst)
-		return ;
+		return (NULL);
 	while (lst->next)
 		lst = lst->next;
 	return (lst);
