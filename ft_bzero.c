@@ -6,7 +6,7 @@
 /*   By: fbendnan <fbendnan@student.42.fr>          +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2025/10/16 00:32:21 by fbendnan          #+#    #+#             */
-/*   Updated: 2025/10/30 20:48:46 by fbendnan         ###   ########.fr       */
+/*   Updated: 2025/11/02 21:51:32 by fbendnan         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -18,6 +18,8 @@ void	ft_bzero(void *s, size_t n)
 	unsigned char	*str;
 
 	i = 0;
+	if (!s)
+		return ;
 	str = (unsigned char *)s;
 	while (i < n)
 	{
